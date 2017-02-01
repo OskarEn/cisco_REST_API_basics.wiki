@@ -12,11 +12,12 @@ http://devnetapic.cisco.com/
 
 Postman is a toolchain for API development. It is a chrome extension that allows you to organise, test and monitor API requests in one place.
 
-#REST web service# 
+#REST web service
 "A web service is a way for two systems to communicate through a defined interface."
 
 REST is a way to architect network applications.
 It is easy to call - just like a HTTP request
 
-###rest tutorial ### (psst. Representational State Transfer)
+###rest tutorial
+(psst. Representational State Transfer)
 http://rest.elkstein.org/
